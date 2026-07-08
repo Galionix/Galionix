@@ -11,6 +11,7 @@ I build and rescue web products, admin panels, APIs, automations and integration
 - Russian search spelling: Дмитрий Галактионов
 - Developer handle: Galionix
 - Website: [thedimas.com](https://thedimas.com)
+- LinkedIn: [linkedin.com/in/galionix](https://www.linkedin.com/in/galionix)
 - Contact: [Telegram](https://t.me/galionix) or [email](mailto:galionix2@gmail.com)
 
 ## What I Work On
